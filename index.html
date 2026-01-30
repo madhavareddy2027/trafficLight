@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="index.css">
+    <link
+        rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    />
+</head>
+
+<body>
+    <div class="full-background d-flex flex-column justify-content-center align-items-center text-center">
+        <h1>Traffic Light</h1>
+
+        <div class="d-flex flex-row mt-4">
+           
+            <div class="d-flex flex-column mr-4">
+                <button class="button-size mb-2" id="redColor">Stop</button>
+                <button class="button-size mb-2" id="yellowColor">Ready</button>
+                <button class="button-size" id="greenColor">Go</button>
+            </div>
+            
+            <div class="full-card d-flex justify-content-center align-items-center">
+                <div>
+                    <div class="traffic-light" id="turnRed"></div>
+                    <div class="traffic-light" id="turnYellow"></div>
+                    <div class="traffic-light" id="turnGreen"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
